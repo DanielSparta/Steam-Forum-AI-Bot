@@ -8,6 +8,7 @@ To use this bot, you simply need to put the username and password in a file call
 1. Some angry person tried to sue Valve because of this bot.
 2. As part of the research I did for this project, I discovered some security vulnerabilities. I chained them and developed a vulnerability chain for Steam Client 1-Click RCE. I reported it (along with additional vulnerabilities) to Valve's bug bounty program on HackerOne, and they fixed most of these vulnerabilities.
 
+This project is how I got started in valve bug bounty program
 https://hackerone.com/danielsparta
 
 # Setup Video Tutorial:
